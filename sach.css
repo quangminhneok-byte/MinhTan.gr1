@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    color: #333;
+}
+.nendong{
+    position: fixed;
+    Min-width:100%;
+    Min-height:100%;
+    z-index: -99;
+}
+.minhbeo{
+    display: flex;
+    justify-content: space-between;
+    padding: 10% 27%;
+}
+.anhsachpre{
+    width: 250px; 
+    height: auto; 
+    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.5), 0 0 70px 30px #FFD700;
+}
+.anhsachnor{
+    width: 250px; 
+    height: auto; 
+    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.5);
+}

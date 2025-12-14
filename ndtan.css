@@ -1,0 +1,232 @@
+html{
+    scroll-behavior: smooth;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 ;
+    background-color: rgb(255, 255, 255);
+}
+.vidbg{
+    z-index: -100;
+    min-width: 100%;
+    min-height: 100%;
+    position: fixed;
+}
+.return{
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.647);
+    color: white;
+    cursor: pointer;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    padding: 10px;
+    transition: transform 0.3s;
+}
+.return:hover{
+    transform: scale(1.3);
+}
+.dt{
+     background-color:white;
+     padding: 20px ;
+     position: relative;
+}
+.vhchinh{
+   display: flex;
+   justify-content: space-between;
+}
+.vlogo{
+    padding-left: 150px;
+    display: flex;
+    align-items: center;
+}
+.logo{
+    transition: font-size 0.3s, color 0.3s;
+    cursor: pointer;
+    color:#470f17;
+    font-weight: 900;
+    font-size: 35px;
+    display: flex;
+}
+.logo:hover{
+    color: #B7372B;
+    font-size: 45px;
+}
+.tentv{
+    padding:5px;
+    font-size: 10px;
+    display: flex;
+    font-weight: 700;
+}
+.vdhuong{
+    padding-right: 150px;
+    display: flex;
+}
+.vdhuong ul{
+    align-items: center;
+    list-style: none;
+    display: flex;
+}
+.vdhuong li{
+    cursor: pointer;
+    padding-left: 30px;
+    color:rgb(4, 3, 3);
+    font-weight: 700;
+    font-size: 18px;
+    transition: color 0.3s, font-size 0.3s;
+}
+.vdhuong li:hover{
+    font-size: 24px;
+    color: #B7372B;
+}
+.tkiem{
+    position: relative;
+    height: auto;
+}
+.vtkiem{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.268);
+    padding: 50px;
+    padding-bottom: 80px;
+}
+.vtkiem h1{
+    display: flex;
+    color: white;
+    padding-bottom: 10px;
+}
+.ovanut{
+    width: 1000px;
+    max-width: 90%;
+    background-color: white;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.otk{
+    flex-grow: 1;
+    padding: 15px;
+    border: none;
+    font-size: 16px;
+}
+.tim{
+    color: white;
+    background-color:#470f17 ;
+    border: none;
+    padding: 0 15px
+}
+.vui{
+    display: flex;
+    position: relative;
+    height: 450px;
+}
+.sach{
+    margin-bottom: 200px;
+    height: auto;
+    position: relative;
+    align-items: center;
+}
+.demuc{
+    background-color: rgba(0, 0, 0, 0.501);
+    padding: 35px;
+    color:  white;
+    text-align: center;
+    font-weight: 700;
+    font-size: 20px;
+}
+#hihihi{
+    margin: 170px 0;
+}
+.dsach{
+    justify-content: space-between;
+    display: flex;
+    padding: 40px 15%;
+}
+.thesach{
+    width: 200px;
+    position: relative;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0);
+    justify-content: flex-end;
+    border-radius: 7px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.thesach:hover{
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+.thesach img{
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+}
+.tdesach{
+    padding: 5px;
+    font-weight: 700;
+    font-size: 15px;
+    text-align: center;
+    color: white;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, 0.31);
+}
+.linksach{
+    display: block;
+    z-index:100;
+}
+.vfeedback{
+    justify-content: space-between;
+    padding: 10px 5%;
+    align-items: center;
+    height: 200px;
+    background-color: rgba(0, 0, 0, 0.299);
+    position: relative;
+    display: flex;
+    overflow: hidden;
+}
+.rate{
+    padding:0 1%;
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    display: flex;
+}
+.rate p{
+    padding-right: 30px;
+}
+.tick{
+    transform:scale(1.4);
+}
+.feedback{
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    display: flex;
+}
+.feedback p{
+    margin-left: 10px;
+    padding-right: 20px ;
+}
+.nhapfeedback{
+    font-size: 14px;
+    color: white;
+    border-radius: 10px;
+    background-color: #470f1752;
+}
+.guidiykien{
+    font-weight: 700;
+    font-size:18px;
+    color: white;
+    background-color: #470f179d;
+    border-radius: 10px;
+    border-color: rgba(0, 0, 0, 0.126);
+}
